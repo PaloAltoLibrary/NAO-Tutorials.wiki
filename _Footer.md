@@ -1,0 +1,1 @@
+Library released under MIT license. Copyright 2017 [Palo Alto City Library](https://github.com/PaloAltoLibrary).
