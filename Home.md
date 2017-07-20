@@ -2,7 +2,7 @@ Welcome to the Palo Alto City Library ebranch wiki!
 
 ## NAO
 
-### [NAO tutorials](https://github.com/PaloAltoLibrary/NAO-Tutorials)
+### NAO tutorials
 * [NAO tutorial one](https://github.com/PaloAltoLibrary/NAO-Tutorials/blob/master/Tutorial%201/README.md)
 ### Resources
 * [About NAO](https://github.com/PaloAltoLibrary/NAO-Tutorials#about-nao)
