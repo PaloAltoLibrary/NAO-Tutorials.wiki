@@ -2,8 +2,8 @@ Welcome to the Palo Alto City Library ebranch wiki!
 
 ## NAO
 
-### NAO tutorials
-* [NAO tutorial one](https://github.com/PaloAltoLibrary/NAO-Tutorials/blob/master/Tutorial/README1.md)
+### [NAO tutorials](https://github.com/PaloAltoLibrary/NAO-Tutorials)
+
 ### Resources
 * [About NAO](https://github.com/PaloAltoLibrary/NAO-Tutorials)
 * [License Key for Palo Alto City Library users](https://library.cityofpaloalto.org/registration-for-nao-license-key/)
