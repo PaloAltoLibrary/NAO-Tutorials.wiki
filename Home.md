@@ -1,4 +1,4 @@
-Welcome to the Palo Alto City Library ebranch wiki!
+Welcome to the Palo Alto City Library eLibrary wiki!
 
 ## NAO
 
